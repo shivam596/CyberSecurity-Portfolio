@@ -14,7 +14,7 @@
 
 Cybersecurity analyst with hands-on experience in security operations, SIEM monitoring, alert triage, phishing and malware investigation, vulnerability management, and threat intelligence. My interests include detection engineering, threat hunting, OSINT, and digital forensics.
 
-This repository documents my practical cybersecurity projects, labs, technical learning, certifications, and professional development.
+This repository documents practical cybersecurity projects, labs, technical learning, certifications, and professional development.
 
 ## Core Areas
 
@@ -24,6 +24,17 @@ This repository documents my practical cybersecurity projects, labs, technical l
 - Threat intelligence, OSINT, and infrastructure analysis
 - Digital forensics and incident response
 - Security automation and scripting
+
+## Featured Projects
+
+### 1. [OSINT Automation Using n8n](Projects/OSINT-Automation-n8n/README.md)
+Full-stack OSINT collection and evidence-packaging workflow using n8n, 11 provider lookup streams, JavaScript normalization, Flask proxying, Docker, ngrok, ReportLab PDF generation, and SHA-256 integrity manifests.
+
+### 2. [Comparative Analysis of SIEM Tools](Projects/SIEM-Comparative-Analysis/README.md)
+Academic comparison of IBM QRadar, Splunk, Elastic Stack, AlienVault OSSIM, Snort, and Windows Event Log across detection, scalability, deployment, integration, cost, compliance reporting, usability, and organizational fit.
+
+### 3. [Cyber Threat Intelligence Research & Infrastructure Analysis](Projects/CTI-Infrastructure-Analysis/README.md)
+Project folder reserved for a detailed write-up and sanitized supporting material.
 
 ## Experience
 
@@ -39,29 +50,12 @@ This repository documents my practical cybersecurity projects, labs, technical l
 
 > Current employment details are intentionally omitted from this public portfolio.
 
-## Projects
+Internship completion certificate index: [Experience](Experience/README.md)
 
-### 1. OSINT Automation using n8n
-*Jan 2026 – Apr 2026*
+## Education
 
-- Built and containerized an n8n workflow with Docker for infrastructure profiling, IOC enrichment, and report generation.
-- Integrated nine APIs and services, including AbuseIPDB, VirusTotal, Shodan, Whois, DNS, WhatsMyName, Kickbox, Numverify, and Screenshot API.
-- Added a Flask microservice for automated evidence capture.
-- Validated the workflow against 20+ threat indicators and malicious domains.
-
-### 2. Cyber Threat Intelligence Research & Infrastructure Analysis
-*Sep 2025 – Oct 2025*
-
-- Investigated phishing, credential-harvesting, and malware-delivery campaigns through redirect-chain and TLS-certificate analysis.
-- Used URLScan, Censys, Shodan, VirusTotal, SecurityTrails, and historical Whois data for infrastructure pivots.
-- Mapped linked domains and host IPs into adversary infrastructure clusters using Maltego.
-
-### 3. SIEM Tools Comparative Analysis
-*Jan 2025 – May 2025*
-
-- Deployed Wazuh, Splunk, QRadar, ELK Stack, and OSSIM with Windows Event Logs, Sysmon, Snort, and Linux logs.
-- Ran simulated attack scenarios across the platforms.
-- Compared ingestion latency, parsing, rule configuration, cost, usability, scalability, visibility, and integrations.
+- **M.Sc. Digital Forensics and Information Security** — National Forensic Sciences University | CGPA: 8.83 | Jul 2024 – Apr 2026
+- **Bachelor of Computer Applications** — Guru Gobind Singh Indraprastha University | CGPA: 9.0 | Aug 2020 – Jul 2023
 
 ## Technical Skills
 
@@ -79,12 +73,9 @@ This repository documents my practical cybersecurity projects, labs, technical l
 
 MITRE ATT&CK · MITRE D3FEND · NIST CSF · NIST SP 800-61 · Cyber Kill Chain · OSINT Framework · SANS PICERL · OWASP Top 10
 
-## Education
-
-- **M.Sc. Digital Forensics and Information Security** — National Forensic Sciences University | CGPA: 8.83 | Jul 2024 – Apr 2026
-- **Bachelor of Computer Applications** — Guru Gobind Singh Indraprastha University | CGPA: 9.0 | Aug 2020 – Jul 2023
-
 ## Certifications & Achievements
+
+See the [Certificates index](Certificates/README.md) for the documented credentials, including TryHackMe SOC Level 1, Cyber Security 101, Introduction to Cyber Security, Pre Security, Microsoft CyberShikshaa, and CSRBOX / IBM SkillsBuild Academic Internship.
 
 - ISC2 Certified in Cybersecurity (CC) — Valid Jan 2024 – Jan 2027
 - TryHackMe SOC Level 1 Certificate
@@ -96,10 +87,11 @@ MITRE ATT&CK · MITRE D3FEND · NIST CSF · NIST SP 800-61 · Cyber Kill Chain �
 ```text
 Portfolio/
 ├── Certificates/
+├── Experience/
 ├── Projects/
 │   ├── OSINT-Automation-n8n/
-│   ├── CTI-Infrastructure-Analysis/
-│   └── SIEM-Comparative-Analysis/
+│   ├── SIEM-Comparative-Analysis/
+│   └── CTI-Infrastructure-Analysis/
 ├── SIEM/
 ├── Tools/
 ├── TryHackMe/
@@ -107,11 +99,9 @@ Portfolio/
 └── README.md
 ```
 
-Each project folder will contain its own overview, architecture or workflow, setup notes, evidence/screenshots where appropriate, and lessons learned. Only sanitized, non-sensitive material should be published.
-
 ## Disclaimer
 
-This portfolio is intended for educational and professional demonstration. Do not upload credentials, access tokens, private work data, confidential company information, live sensitive indicators, copyrighted lab solutions, or evidence containing personal information.
+This portfolio is intended for educational and professional demonstration. Do not upload credentials, access tokens, private work data, confidential company information, sensitive live indicators, copyrighted lab solutions, or evidence containing personal information.
 
 ---
 
