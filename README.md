@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  New Delhi, India · <a href="mailto:shivamkabra321@gmail.com">Email</a> · <a href="https://www.linkedin.com/">LinkedIn</a> · <a href="https://tryhackme.com/">TryHackMe</a>
+  New Delhi, India · <a href="mailto:shivamkabra321@gmail.com">Email</a> · LinkedIn · Credly · TryHackMe
 </p>
 
 ---
