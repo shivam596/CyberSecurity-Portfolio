@@ -1,8 +1,5 @@
 # Comparative Analysis of SIEM Tools
 
-> Minor Project Report · M.Sc. Digital Forensics and Information Security · National Forensic Sciences University, Delhi Campus · May 2023  
-> Supervisor: Komal Yadav
-
 ## Executive overview
 
 This project compares six security monitoring technologies: Windows Event Log, IBM QRadar, AlienVault OSSIM, Snort, Splunk, and the Elastic Stack (Elasticsearch, Logstash, and Kibana). It evaluates how their capabilities and trade-offs differ across detection, scalability, deployment, integration, cost, compliance reporting, usability, and overall suitability.
@@ -133,6 +130,6 @@ The report proposes examining automated incident response (for example endpoint 
 
 SIEM fundamentals; log-source onboarding concepts; event collection and correlation; platform architecture; virtualized lab planning; qualitative product evaluation; network IDS versus SIEM role differentiation; compliance-reporting concepts; and technical research.
 
-## Source and provenance
+## Documentation note
 
-Based on the submitted minor project report **“Comparative Analysis of SIEM Tools,” National Forensic Sciences University, May 2023**. The technical comparisons and setup outlines summarize that report. This GitHub case study is a derivative technical summary and not a substitute for the full academic report.
+This page is a standalone technical case study describing the compared technologies, evaluation dimensions, findings, limitations, and deployment considerations.
