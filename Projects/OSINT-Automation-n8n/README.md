@@ -1,8 +1,5 @@
 # OSINT Automation Using n8n
 
-> Major Project Report · M.Sc. Digital Forensics and Information Security · National Forensic Sciences University, Delhi Campus · April 2026  
-> Supervisor: Ms. Aashi Yadav
-
 ## Executive overview
 
 This project designed a full-stack OSINT automation platform to reduce repetitive manual checks across public-information and threat-intelligence services. An investigator enters indicators through a browser interface. An n8n workflow orchestrates lookups, a Flask service brokers requests to the locally hosted workflow and generates the report, and the browser receives a ZIP evidence package.
@@ -137,6 +134,6 @@ The project report proposes adding more OSINT providers, additional output forma
 
 OSINT collection; API integration; n8n workflow orchestration; fan-out/fan-in processing; JavaScript JSON parsing and normalization; Python and Flask backend development; Docker deployment; webhook design; ngrok tunnel architecture; ReportLab PDF generation; screenshot evidence handling; SHA-256 integrity hashing; fault-tolerant workflow design; and forensic-minded evidence packaging.
 
-## Source and provenance
+## Documentation note
 
-Based on the submitted major project report **“OSINT Automation Using n8n,” National Forensic Sciences University, April 2026**. This case study summarizes the report's architecture, implementation, findings, and stated limitations. It is a derivative technical summary, not a replacement for the full academic report.
+This page is a standalone technical case study describing the system's architecture, implementation approach, results, constraints, and possible next steps.
