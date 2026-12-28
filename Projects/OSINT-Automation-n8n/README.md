@@ -14,7 +14,7 @@ The platform addresses orchestration and evidence packaging. It does not replace
 
 ## Objectives and scope
 
-The submitted major project report sets out these objectives:
+The project objectives are:
 
 - Build a dark-themed HTML frontend (osint_tool.html) for multiple indicator types.
 - Use n8n to collect, verify, and aggregate OSINT information from multiple APIs and web sources.
