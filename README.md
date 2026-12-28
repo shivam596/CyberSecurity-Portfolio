@@ -54,7 +54,7 @@ Internship completion certificate index: [Experience](Experience/README.md)
 
 ## Education
 
-- **M.Sc. Digital Forensics and Information Security** — National Forensic Sciences University | CGPA: 8.83 | Jul 2024 – Apr 2026
+- **M.Sc. Digital Forensics and Information Security** | CGPA: 8.83 | Jul 2024 – Apr 2026
 - **Bachelor of Computer Applications** — Guru Gobind Singh Indraprastha University | CGPA: 9.0 | Aug 2020 – Jul 2023
 
 ## Technical Skills
