@@ -2,18 +2,18 @@
 
 A collection of completed cybersecurity training programs and certifications.
 
-Each credential includes its issuer, completion details, and a direct link to the certificate PDF.
+Each credential includes its issuer, completion date, and a direct link to the certificate PDF.
 
 ---
 
 ## Security Operations & Blue Team
 
-| Certification | Issuer / Program | Completion details | Certificate |
+| Certification | Issuer / Program | Completion date | Certificate |
 |---|---|---|---|
-| **SOC Level 1** | TryHackMe — SOC Level 1 Learning Path | 9 November 2026 · 65 hours 29 minutes | [View Certificate](./TryHackMe-SOC-Level-1.pdf) |
-| **Cyber Security 101** | TryHackMe — Cyber Security 101 Learning Path | 20 November 2025 · 45 hours 53 minutes | [View Certificate](./TryHackMe-Cyber-Security-101.pdf) |
-| **Introduction to Cyber Security** | TryHackMe — Introduction to Cyber Security Learning Path | 27 February 2025 · 7 hours 40 minutes | [View Certificate](./TryHackMe-Introduction-to-Cyber-Security.pdf) |
-| **Pre Security** | TryHackMe — Pre Security Learning Path | 8 March 2025 · 7 hours 28 minutes | [View Certificate](./TryHackMe-Pre-Security.pdf) |
+| **SOC Level 1** | TryHackMe — SOC Level 1 Learning Path | 9 November 2026 | [View Certificate](./TryHackMe-SOC-Level-1.pdf) |
+| **Cyber Security 101** | TryHackMe — Cyber Security 101 Learning Path | 20 November 2025 | [View Certificate](./TryHackMe-Cyber-Security-101.pdf) |
+| **Introduction to Cyber Security** | TryHackMe — Introduction to Cyber Security Learning Path | 27 February 2025 | [View Certificate](./TryHackMe-Introduction-to-Cyber-Security.pdf) |
+| **Pre Security** | TryHackMe — Pre Security Learning Path | 8 March 2025 | [View Certificate](./TryHackMe-Pre-Security.pdf) |
 
 ## Academic & Professional Programs
 
