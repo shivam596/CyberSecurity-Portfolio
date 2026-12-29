@@ -90,7 +90,7 @@ Portfolio/
 ---
 
 <p align="center">
-  New Delhi, India · <a href="mailto:shivamkabra321@gmail.com">Email</a> · LinkedIn · Credly · TryHackMe
+  New Delhi, India · <a href="mailto:shivamkabra321@gmail.com">Email</a> · <a href="https://www.linkedin.com/in/shivam-kabra-8b574632b/">LinkedIn</a> · <a href="https://www.credly.com/users/shivam-kabra">Credly</a> · <a href="https://tryhackme.com/p/50ul0fD3m0nX">TryHackMe</a>
 </p>
 
 <p align="center"><i>Learning by building. Securing by understanding.</i></p>
