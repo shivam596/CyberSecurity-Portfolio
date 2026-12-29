@@ -1,15 +1,5 @@
 # Shivam Kabra | Cybersecurity Portfolio
 
-<p align="center">
-  <strong>Cybersecurity Analyst | SOC Operations | Threat Intelligence | Digital Forensics</strong>
-</p>
-
-<p align="center">
-  New Delhi, India · <a href="mailto:shivamkabra321@gmail.com">Email</a> · LinkedIn · Credly · TryHackMe
-</p>
-
----
-
 ## About Me
 
 Cybersecurity analyst with hands-on experience in security operations, SIEM monitoring, alert triage, phishing and malware investigation, vulnerability management, and threat intelligence. My interests include detection engineering, threat hunting, OSINT, and digital forensics.
@@ -47,8 +37,6 @@ Project folder reserved for a detailed write-up and sanitized supporting materia
 - Developed an AI-assisted threat-hunting workflow integrated with Wazuh to correlate events and generate plain-language incident summaries.
 - Built a multithreaded PowerShell file-hashing scanner to match files against IOC hash lists.
 - Implemented custom Group Policy Objects to strengthen Active Directory security and auditing.
-
-> Current employment details are intentionally omitted from this public portfolio.
 
 Internship completion certificate index: [Experience](Experience/README.md)
 
@@ -99,10 +87,10 @@ Portfolio/
 └── README.md
 ```
 
-## Disclaimer
-
-This portfolio is intended for educational and professional demonstration. Do not upload credentials, access tokens, private work data, confidential company information, sensitive live indicators, copyrighted lab solutions, or evidence containing personal information.
-
 ---
+
+<p align="center">
+  New Delhi, India · <a href="mailto:shivamkabra321@gmail.com">Email</a> · LinkedIn · Credly · TryHackMe
+</p>
 
 <p align="center"><i>Learning by building. Securing by understanding.</i></p>
